@@ -28,8 +28,10 @@ To set up the "ConvertShimeji" python script:
     1. Choose "Encoding" on the Notepad++ menu bar and select "Encode in UTF-8"
     1. Copy and paste the following code into the file, then save the file. Afterwards, the script will be ready to use as explained in the previous section:
 
-	editor.replace("<マスコット ", "<Mascot ")
-	editor.replace("<動作リスト>", "<ActionList>")
+***
+
+    editor.replace("<マスコット ", "<Mascot ")
+    editor.replace("<動作リスト>", "<ActionList>")
 	editor.replace("<動作 ", "<Action ")
 	editor.replace("名前=", "Name=")
 	editor.replace("\"振り向く\"", "\"Look\"")
